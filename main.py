@@ -83,11 +83,11 @@ def selectAndCopy():
 
 def main():
     print("------------------------------------------------------------")
-    print("             Welcome to the Isr4el Simulator!!!             ")
+    print("            Welcome to the Zionism Simulator!!!             ")
     print("------------------------------------------------------------")
 
     while True:
-        risp = input("Wanna let Isr steal some of your stuff? (yes/no)\n").lower().strip()
+        risp = input("Wanna let the zios steal some of your stuff? (yes/no)\n").lower().strip()
         
         if risp == "yes":
             selectAndCopy()
@@ -98,8 +98,8 @@ def main():
             print("Bro, just type yes or no\n")
             
 
-    print("This small program must have a political/activist purpose\n")
-    print("          obviously you don't have to use it fr          \n")
+    print(" This small program must have a political/activist purpose \n")
+    print("          obviously you don't have to use it fr            \n")
 
 if __name__ == "__main__":
     main()
