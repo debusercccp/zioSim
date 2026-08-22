@@ -87,15 +87,15 @@ def main():
     print("------------------------------------------------------------")
 
     while True:
-        risp = input("Wanna let the zios steal some of your stuff? (yes/no)\n").lower().strip()
+        risp = input(" Wanna let the zios steal some of your stuff? (yes/no) \n").lower().strip()
         
         if risp == "yes":
             selectAndCopy()
         elif risp == "no":
-            print("Oh, that's sad. Bye :( \n")
+            print(" So stand up for the cause! \n")
             break
         else:
-            print("Bro, just type yes or no\n")
+            print(" Bro, just type yes or no\n")
             
 
     print(" This small program must have a political/activist purpose \n")
